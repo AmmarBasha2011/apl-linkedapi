@@ -1,20 +1,20 @@
 {
-  "name": "linkedapi",
-  "package": "linkedapi",
-  "version": "1.0.0",
-  "title": "مكتبة linkedapi — مكتبة linkedapi للغة APL للغة APL",
-  "description": "مكتبة linkedapi للغة APL. كلمات عربية للغة APL تلف حزمة linkedapi.",
-  "entry": "linkedapi_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "linkedapi"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "linkedapi"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-linkedapi"
+ "name": "linkedapi",
+ "package": "linkedapi",
+ "version": "1.0.0",
+ "title": "مكتبة linkedapi للغة APL",
+ "description": "مكتبة linkedapi للغة APL. كلمات عربية للغة APL تلف حزمة linkedapi.",
+ "entry": "linkedapi_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "linkedapi"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "linkedapi"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-linkedapi"
 }
